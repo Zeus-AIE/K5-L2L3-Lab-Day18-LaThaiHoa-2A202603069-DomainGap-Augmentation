@@ -1,0 +1,15 @@
+{
+  "note": "Giữ lật ngang và thêm 60 ảnh CARLA ban ngày để kiểm tra liệu tăng ví dụ người có cải thiện AP50 person trên ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 60,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

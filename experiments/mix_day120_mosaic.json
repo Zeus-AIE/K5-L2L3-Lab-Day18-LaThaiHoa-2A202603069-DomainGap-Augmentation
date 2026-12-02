@@ -1,0 +1,16 @@
+{
+  "note": "Thêm mosaic xác suất 0,3 vào hỗn hợp 120 ảnh CARLA để kiểm tra tác động của bối cảnh ghép và vật thể thu nhỏ.",
+  "real": 1,
+  "synth": {
+    "count": 120,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

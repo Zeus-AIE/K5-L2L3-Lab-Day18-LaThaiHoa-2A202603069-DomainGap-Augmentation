@@ -1,0 +1,80 @@
+{
+  "name": "real_flip",
+  "seed": 0,
+  "config": {
+    "note": "Kiểm tra giả thuyết lật ngang giúp YOLO26n nhận dạng xe và người tốt hơn khi hướng di chuyển thay đổi.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 141,
+  "labels": "5c6e5d900c04",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 7,
+        "fp": 9,
+        "ap50": 27.8,
+        "recall": 25.9,
+        "precision": 43.8
+      },
+      "car": {
+        "support": 108,
+        "tp": 66,
+        "fp": 20,
+        "ap50": 66.8,
+        "recall": 61.1,
+        "precision": 76.7
+      },
+      "all": {
+        "support": 135,
+        "tp": 73,
+        "fp": 29,
+        "ap50": 47.3,
+        "recall": 54.1,
+        "precision": 71.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 14,
+        "fp": 0,
+        "ap50": 83.0,
+        "recall": 53.8,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 7,
+        "ap50": 97.3,
+        "recall": 95.5,
+        "precision": 75.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 35,
+        "fp": 7,
+        "ap50": 90.2,
+        "recall": 72.9,
+        "precision": 83.3
+      }
+    }
+  }
+}
